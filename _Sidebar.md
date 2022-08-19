@@ -19,6 +19,7 @@
 * __[13주차](https://github.com/PYC-Graduation-Project/Revive/wiki/%EC%B5%9C%EC%A4%80%ED%98%81---%EB%B3%B4%EA%B3%A0%EC%84%9C-13%EC%A3%BC%EC%B0%A8)__
 * __[14주차](https://github.com/PYC-Graduation-Project/Revive/wiki/%EC%B5%9C%EC%A4%80%ED%98%81---%EB%B3%B4%EA%B3%A0%EC%84%9C-14%EC%A3%BC)__
 * __[15주차](https://github.com/PYC-Graduation-Project/Revive/wiki/%EC%B5%9C%EC%A4%80%ED%98%81---%EB%B3%B4%EA%B3%A0%EC%84%9C-15%EC%A3%BC%EC%B0%A8)__
+* __[16주차](https://github.com/PYC-Graduation-Project/Revive/wiki/%EC%B5%9C%EC%A4%80%ED%98%81---%EB%B3%B4%EA%B3%A0%EC%84%9C-16%EC%A3%BC%EC%B0%A8)__
 * __[17주차](https://github.com/PYC-Graduation-Project/Revive/wiki/%EC%B5%9C%EC%A4%80%ED%98%81---%EB%B3%B4%EA%B3%A0%EC%84%9C-17%EC%A3%BC%EC%B0%A8)__
 
 ***
